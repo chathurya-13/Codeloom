@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:linear-gradient(135deg,#2C1810,#4E342E,#6D4C41);
+    min-height:100vh;
+    color:#FFF8E7;
+}
+
+a{
+    text-decoration:none;
+    color:inherit;
+}
+
+button{
+    cursor:pointer;
+    border:none;
+    outline:none;
+    transition:.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+input{
+    width:100%;
+    padding:12px;
+    border-radius:10px;
+    border:none;
+    outline:none;
+    margin-top:8px;
+    margin-bottom:18px;
+    background:#f5f5f5;
+    color:#333;
+}
+
+.card{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(10px);
+    border-radius:20px;
+    box-shadow:0 8px 25px rgba(0,0,0,.35);
+    padding:25px;
+}
+
+.title{
+    font-size:34px;
+    text-align:center;
+    font-weight:700;
+    color:#FFD9B3;
+}
+
+.subtitle{
+    text-align:center;
+    color:#FFE8D6;
+    margin-bottom:25px;
+}
+
+.primary-btn{
+    background:#B22222;
+    color:white;
+    padding:12px 28px;
+    border-radius:30px;
+    font-size:16px;
+}
+
+.primary-btn:hover{
+    background:#8B0000;
+}
+
+.course-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:25px;
+    margin-top:35px;
+}
+
+.course-card{
+    background:#5D4037;
+    border-radius:18px;
+    padding:25px;
+    transition:.3s;
+    box-shadow:0 5px 18px rgba(0,0,0,.4);
+}
+
+.course-card:hover{
+    transform:translateY(-8px);
+}
+
+.fade{
+    animation:fadeIn .8s ease;
+}
+
+@keyframes fadeIn{
+
+from{
+opacity:0;
+transform:translateY(30px);
+}
+
+to{
+opacity:1;
+transform:translateY(0);
+}
+
+}
+
+::-webkit-scrollbar{
+width:10px;
+}
+
+::-webkit-scrollbar-thumb{
+background:#8D6E63;
+border-radius:20px;
+}

@@ -1,0 +1,63 @@
+.notes{
+    min-height:100vh;
+    padding:40px;
+    background:linear-gradient(135deg,#2C1810,#4E342E,#6D4C41);
+}
+
+.notes h1{
+    text-align:center;
+    color:#FFE0B2;
+    font-size:45px;
+}
+
+.subtitle{
+    text-align:center;
+    color:white;
+    margin-top:10px;
+    margin-bottom:40px;
+}
+
+.notes-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+    gap:30px;
+}
+
+.note-card{
+    background:rgba(255,255,255,.12);
+    backdrop-filter:blur(12px);
+    border-radius:20px;
+    padding:25px;
+    color:white;
+    transition:.3s;
+    box-shadow:0 8px 20px rgba(0,0,0,.3);
+}
+
+.note-card:hover{
+    transform:translateY(-8px);
+}
+
+.note-card h2{
+    color:#FFD180;
+    margin-bottom:15px;
+}
+
+.note-card p{
+    line-height:1.7;
+}
+
+.note-card button{
+    margin-top:20px;
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:25px;
+    background:#B22222;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+}
+
+.note-card button:hover{
+    background:#8B0000;
+}
